@@ -2,7 +2,7 @@
 
 Infers lender credit boxes from public SEC filings, scores how well a deal fits each lender, and flags when a lender's mandate drifts between filings.
 
-It was built as a small proxy for the problem that [Forward](https://useforward.co) works on. I have not contacted Forward. It uses public data only.
+It was built as a small proxy for the problem that [Forward](https://useforward.co) works on. It is an independent side project, not affiliated with Forward, and it uses public data only.
 
 ## What Forward does
 
