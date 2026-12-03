@@ -1,0 +1,1813 @@
+[
+ {
+  "ticker": "ARCC",
+  "family": "bdc",
+  "period": "2025-12-31",
+  "source": "10-Q filed 2026-10-27 (0001628280-26-067383)",
+  "n_positions": 1446,
+  "n_debt_positions": 924,
+  "total_fv_usd": 34098400000.0,
+  "size_usd": {
+   "p10": 430000.00000000116,
+   "p50": 8500000.0,
+   "p90": 59510000.000000015,
+   "n": 924,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.5116281115829482,
+   "other": 0.27119747554137436,
+   "equity": 0.13139032916500482,
+   "subordinated": 0.0434184595171621,
+   "second_lien": 0.042365624193510545
+  },
+  "industry_mix": {
+   "Software and Services": 0.23850594204471456,
+   "Financial Services": 0.12427759387887996,
+   "Healthcare": 0.11305825374430215,
+   "Commercial and Professional Services": 0.09417394725417842,
+   "Consumer Services": 0.05641550900803126,
+   "Insurance": 0.05159946820056436,
+   "Consumer Distribution and Retail": 0.04831981224224007,
+   "Capital Goods": 0.04578291187323638,
+   "Sports Media and Entertainment": 0.040414043846320816,
+   "Investment Funds and Vehicles": 0.03873182114174083,
+   "Pharmaceuticals Biotechnology and Life Sciences": 0.02695965378771435,
+   "Materials": 0.022269101367484265,
+   "Independent Power and Renewable Electricity Producers": 0.021797672020837856,
+   "Consumer Durables and Apparel": 0.019803424137182547,
+   "Household and Personal Products": 0.014122530931191665,
+   "Automobiles and Components": 0.012979569133926634,
+   "Food and Beverage": 0.011066719123073583,
+   "Energy": 0.010232390926850445,
+   "Gas Utilities": 0.0035950727154330365,
+   "Technology Hardware and Equipment": 0.002055296288257,
+   "Telecommunication Services": 0.002055296288257,
+   "Data Centers": 0.0013600227914043845,
+   "Transportation": 0.0004239472541784241
+  },
+  "industry_basis": "tagged industry totals",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 450.0,
+   "p50": 500.0,
+   "p90": 650.0,
+   "n": 874
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.29206355723435706,
+   "industry_hhi": 0.11009899030995604
+  }
+ },
+ {
+  "ticker": "ARCC",
+  "family": "bdc",
+  "period": "2026-09-30",
+  "source": "10-Q filed 2026-10-27 (0001628280-26-067383)",
+  "n_positions": 1462,
+  "n_debt_positions": 926,
+  "total_fv_usd": 34519300000.0,
+  "size_usd": {
+   "p10": 600000.0,
+   "p50": 8500000.0,
+   "p90": 57150000.0,
+   "n": 926,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.47653631446755873,
+   "other": 0.3081059001775818,
+   "equity": 0.12894815364158602,
+   "subordinated": 0.052443126019357286,
+   "second_lien": 0.033966505693916155
+  },
+  "industry_mix": {
+   "Software and Services": 0.21579044658811608,
+   "Financial Services": 0.14479710809719093,
+   "Healthcare": 0.10061754174568509,
+   "Commercial and Professional Services": 0.09360686826917153,
+   "Consumer Services": 0.06243538746979043,
+   "Insurance": 0.05647905355908067,
+   "Consumer Distribution and Retail": 0.04779786804324161,
+   "Capital Goods": 0.0454016417573239,
+   "Investment Funds and Vehicles": 0.04097546948919302,
+   "Sports Media and Entertainment": 0.03940080650130423,
+   "Pharmaceuticals Biotechnology and Life Sciences": 0.024438084935952294,
+   "Materials": 0.023469324880359844,
+   "Consumer Durables and Apparel": 0.02003929811108905,
+   "Independent Power and Renewable Electricity Producers": 0.015726090796437154,
+   "Food and Beverage": 0.011406037120968349,
+   "Household and Personal Products": 0.010536549297221063,
+   "Energy": 0.010036764957586795,
+   "Automobiles and Components": 0.009841643674304923,
+   "Data Centers": 0.009571212422037066,
+   "Technology Hardware and Equipment": 0.005360700519638786,
+   "Transportation": 0.005281967370244347,
+   "Gas Utilities": 0.003067169645974682,
+   "Telecommunication Services": 0.0021292182140583175,
+   "Real Estate Management and Development.": 0.0017937465340298363
+  },
+  "industry_basis": "tagged industry totals",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 450.0,
+   "p50": 500.0,
+   "p90": 650.0,
+   "n": 858
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.32642898320649605,
+   "industry_hhi": 0.10348430064628081
+  }
+ },
+ {
+  "ticker": "HTGC",
+  "family": "bdc",
+  "period": "2025-12-31",
+  "source": "10-Q filed 2026-10-29 (0001280784-26-000054)",
+  "n_positions": 345,
+  "n_debt_positions": 142,
+  "total_fv_usd": 4823744000.0,
+  "size_usd": {
+   "p10": 7030300.0,
+   "p50": 22006500.0,
+   "p90": 73398800.0,
+   "n": 142,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.9582927700972522,
+   "equity": 0.03811810908704939,
+   "other": 0.0035891208156983456
+  },
+  "industry_mix": {
+   "Application Software": 0.2611911219143876,
+   "Drug Discovery and Development": 0.21730305198821562,
+   "Healthcare Services": 0.18902687724386996,
+   "Consumer and Business Services": 0.09408682430338444,
+   "System Software": 0.06654814944526052,
+   "Cybersecurity": 0.03502463462006078,
+   "Defense Technologies": 0.030203036774435997,
+   "Diversified Financial Services": 0.022949834837301415,
+   "Healthcare Technology and Digital Health": 0.02292144445084974,
+   "Medical Devices and Equipment": 0.016578685364734114,
+   "Electronics and Computer Hardware": 0.01441516454071073,
+   "Space Technologies": 0.009762825411259671,
+   "Energy Technologies": 0.006545176039900846,
+   "Biotechnology Tools": 0.004447971691100459,
+   "Manufacturing Technology": 0.004321623635365146,
+   "Consumer and Business Products": 0.0017547859473221797,
+   "Financial Technologies": 0.0017482843321042392,
+   "Sustainable and Renewable Technology": 0.0011353987375597012,
+   "Investments Consumer and Business Services and OfferUp": 3.510872217687948e-05
+  },
+  "industry_basis": "position labels",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 115.0,
+   "p50": 245.0,
+   "p90": 803.0,
+   "n": 121
+  },
+  "tenor_years": {
+   "p50": 3.0,
+   "n": 138
+  },
+  "concentration": {
+   "top10_issuer_share": 0.25716186431120724,
+   "industry_hhi": 0.1683112904726985
+  }
+ },
+ {
+  "ticker": "HTGC",
+  "family": "bdc",
+  "period": "2026-09-30",
+  "source": "10-Q filed 2026-10-29 (0001280784-26-000054)",
+  "n_positions": 367,
+  "n_debt_positions": 153,
+  "total_fv_usd": 4885271000.0,
+  "size_usd": {
+   "p10": 6792800.000000001,
+   "p50": 21450000.0,
+   "p90": 65017600.0,
+   "n": 153,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.9587054638319962,
+   "equity": 0.03992081503769187,
+   "other": 0.001373721130311911
+  },
+  "industry_mix": {
+   "Application Software": 0.23261209256342613,
+   "Drug Discovery and Development": 0.20990474575254578,
+   "Healthcare Services": 0.1881047496822618,
+   "Consumer and Business Services": 0.07595230979398981,
+   "Defense Technologies": 0.06453441655610032,
+   "Cybersecurity": 0.04142810015811936,
+   "Healthcare Technology and Digital Health": 0.028212878920279506,
+   "System Software": 0.02519651165315913,
+   "Medical Devices and Equipment": 0.02454500610657183,
+   "Diversified Financial Services": 0.023180774174733788,
+   "Biotechnology Tools": 0.016428901613355244,
+   "Electronics and Computer Hardware": 0.014053284880624536,
+   "Space Technologies": 0.012769922367426377,
+   "Energy Technologies": 0.012266298238556511,
+   "Consumer and Business Products": 0.008559955573526538,
+   "Manufacturing Technology": 0.008138648653400084,
+   "Communications and Networking": 0.006960147509128834,
+   "Financial Technologies": 0.005496638541620346,
+   "Sustainable and Renewable Technology": 0.0016546172611740957
+  },
+  "industry_basis": "position labels",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 145.0,
+   "p50": 275.0,
+   "p90": 775.0,
+   "n": 136
+  },
+  "tenor_years": {
+   "p50": 3.0,
+   "n": 153
+  },
+  "concentration": {
+   "top10_issuer_share": 0.23989989501094208,
+   "industry_hhi": 0.1487739943698785
+  }
+ },
+ {
+  "ticker": "TPVG",
+  "family": "bdc",
+  "period": "2025-12-31",
+  "source": "10-Q filed 2026-11-04 (0001580345-26-000038)",
+  "n_positions": 302,
+  "n_debt_positions": 94,
+  "total_fv_usd": 783544000.0,
+  "size_usd": {
+   "p10": 1000000.0,
+   "p50": 4060500.0,
+   "p90": 19500000.0,
+   "n": 92,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.8216896562286228,
+   "equity": 0.17635001990953922,
+   "unspecified_debt": 0.001960323861838008
+  },
+  "industry_mix": {
+   "Business Productivity Software": 0.1695677976376596,
+   "Consumer Products and Services": 0.1381171470687708,
+   "ECommerce Clothing and Accessories": 0.12835255154458264,
+   "Financial Institution and Services": 0.10933513710125137,
+   "Business Applications Software": 0.06657817993861233,
+   "Other Financial Services": 0.0493947380175995,
+   "Insurance": 0.04039972177730698,
+   "Healthcare Technology Systems": 0.03426861252384994,
+   "Business Products and Services": 0.030386257330466022,
+   "Entertainment": 0.028192382058465054,
+   "Aerospace and Defense": 0.02702461249832492,
+   "Multimedia and Design Software": 0.023941190359200813,
+   "Financial Software": 0.02056295426554952,
+   "Communication Software": 0.016292618803004293,
+   "Educational Training Software": 0.015113362984895571,
+   "Information Services B2C": 0.015052102942396416,
+   "Real Estate Services": 0.013807758329132341,
+   "Network Management Software": 0.013751603290174783,
+   "Database Software": 0.013501458116636568,
+   "Shopping Facilitators": 0.011774690668691652,
+   "Consumer Retail": 0.00791530799124492,
+   "Semiconductors": 0.005819704037419676,
+   "Travel Leisure": 0.004248639197493443,
+   "Computer Hardware": 0.002681403110223408,
+   "General Media and Content": 0.0026686406013694173,
+   "Consumer Finance": 0.0026278005730366477,
+   "Healthcare Services": 0.002609933060641061,
+   "ECommerce Personal Goods": 0.001994780133878718,
+   "Energy": 0.0012673171292012584,
+   "Consumer Non Durables": 0.0008091430613429988,
+   "Food Drug": 0.0006713079657199012,
+   "Commercial Services": 0.0005704841457733761,
+   "Application Software": 0.0003496927425993402,
+   "Social Platform Software": 0.00019271388369525682,
+   "Business To Business Marketplace": 0.00014166384827929475,
+   "Advertising Marketing": 1.659126151018767e-05
+  },
+  "industry_basis": "tagged industry totals",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 175.00000000000003,
+   "p50": 350.00000000000006,
+   "p90": 800.0,
+   "n": 60
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.4086024524468313,
+   "industry_hhi": 0.09095250285557349
+  }
+ },
+ {
+  "ticker": "TPVG",
+  "family": "bdc",
+  "period": "2026-09-30",
+  "source": "10-Q filed 2026-11-04 (0001580345-26-000038)",
+  "n_positions": 310,
+  "n_debt_positions": 95,
+  "total_fv_usd": 717341000.0,
+  "size_usd": {
+   "p10": 814800.0,
+   "p50": 3970000.0,
+   "p90": 19500000.0,
+   "n": 89,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.7979329217206321,
+   "equity": 0.1999788106353882,
+   "unspecified_debt": 0.0020882676439796413
+  },
+  "industry_mix": {
+   "Business Productivity Software": 0.2107352012501725,
+   "ECommerce Clothing and Accessories": 0.13089590585230734,
+   "Consumer Products and Services": 0.1265925131841063,
+   "Financial Institution and Services": 0.08034533088168667,
+   "Business Applications Software": 0.06952760263249974,
+   "Other Financial Services": 0.06280694955397781,
+   "Insurance": 0.044434934013251715,
+   "Business Products and Services": 0.035642741736496314,
+   "Multimedia and Design Software": 0.031517785822921036,
+   "Aerospace and Defense": 0.028350533428313732,
+   "Financial Software": 0.02206063782775556,
+   "Communication Software": 0.021614545941191148,
+   "Entertainment": 0.020237237241423536,
+   "Healthcare Technology Systems": 0.015801411044398687,
+   "Information Services B2C": 0.015748437632869164,
+   "Network Management Software": 0.015731709187123,
+   "Shopping Facilitators": 0.013976616420921151,
+   "Educational Training Software": 0.013863699412134535,
+   "Consumer Retail": 0.008705761973733551,
+   "Semiconductors": 0.006591007623989149,
+   "Travel Leisure": 0.0046045046916320135,
+   "Real Estate Services": 0.0035073974581126687,
+   "Healthcare Services": 0.002881474779776982,
+   "Consumer Finance": 0.0028703224826128718,
+   "Computer Hardware": 0.002570604496327409,
+   "ECommerce Personal Goods": 0.0021760919841470098,
+   "General Media and Content": 0.0013926431083682656,
+   "Database Software": 0.0010511040077173896,
+   "Consumer Non Durables": 0.0008838195502557361,
+   "Food Drug": 0.0007332635385402479,
+   "Energy": 0.0007109589442120275,
+   "Commercial Services": 0.000613376344026063,
+   "Application Software": 0.00038196617787077553,
+   "Social Platform Software": 0.00028717165197583857,
+   "Business To Business Marketplace": 0.0001547381231520295
+  },
+  "industry_basis": "tagged industry totals",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 201.5,
+   "p50": 350.00000000000006,
+   "p90": 775.0,
+   "n": 62
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.42576264287138194,
+   "industry_hhi": 0.10052714793630042
+  }
+ },
+ {
+  "ticker": "OBDC",
+  "family": "bdc",
+  "period": "2025-12-31",
+  "source": "10-Q filed 2026-11-04 (0001655888-26-000069)",
+  "n_positions": 636,
+  "n_debt_positions": 287,
+  "total_fv_usd": 19088830000.0,
+  "size_usd": {
+   "p10": 977000.0,
+   "p50": 26396000.0,
+   "p90": 131406000.0,
+   "n": 281,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.6313814413979275,
+   "equity": 0.1580047074650463,
+   "other": 0.13696690682456703,
+   "second_lien": 0.04445400791981489,
+   "subordinated": 0.019835212530050297,
+   "unspecified_debt": 0.009357723862593988
+  },
+  "industry_mix": {
+   "Internet Software and Services": 0.11231268803140101,
+   "Healthcare Providers and Services": 0.09040418016336034,
+   "Insurance": 0.06287997111099428,
+   "Healthcare Technology": 0.06259826930668208,
+   "Asset Based Lending and Fund Finance": 0.06156841850785711,
+   "Manufacturing": 0.05258990203455485,
+   "Food and Beverage": 0.050167873633427514,
+   "Buildings and Real Estate": 0.04564753105974883,
+   "Healthcare Equipment and Services": 0.04391124013269612,
+   "Financial Services": 0.037860297518389235,
+   "Chemicals": 0.03338567077631553,
+   "Automotive": 0.03269841551234698,
+   "Professional Services": 0.02875847579410464,
+   "Container and Packaging": 0.02792290210170188,
+   "Business Services": 0.02726132784273851,
+   "Joint Ventures": 0.02526239855244128,
+   "Advertising and Media": 0.024066683674008358,
+   "Consumer": 0.023411787690578254,
+   "Infrastructure and Environmental Services": 0.022632129377867637,
+   "Retail": 0.021036325083396482,
+   "Leisure and Entertainment": 0.02001782735297807,
+   "Human Resource Support Services": 0.01993683808423831,
+   "Household Products": 0.017188970548683475,
+   "Aerospace": 0.01388109925386663,
+   "Pharmaceuticals": 0.013265726519274292,
+   "Distribution": 0.012822653293440149,
+   "Energy Equipment and Services": 0.004852738560447926,
+   "Transportation": 0.004601574688801467,
+   "Equity Investments": 0.0037596869904399878,
+   "Education": 0.002700208932885638,
+   "Telecommunication": 0.0005961878703331452
+  },
+  "industry_basis": "tagged industry totals",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 425.00000000000006,
+   "p50": 500.0,
+   "p90": 675.0,
+   "n": 261
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.2602266875444959,
+   "industry_hhi": 0.05212516523991938
+  }
+ },
+ {
+  "ticker": "OBDC",
+  "family": "bdc",
+  "period": "2026-09-30",
+  "source": "10-Q filed 2026-11-04 (0001655888-26-000069)",
+  "n_positions": 612,
+  "n_debt_positions": 278,
+  "total_fv_usd": 18828466000.0,
+  "size_usd": {
+   "p10": 1378900.0000000002,
+   "p50": 26493000.0,
+   "p90": 121886800.00000001,
+   "n": 272,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.5855640071793422,
+   "other": 0.19784107744093438,
+   "equity": 0.1492845460697648,
+   "second_lien": 0.03713701371104794,
+   "subordinated": 0.020405326700539492,
+   "unspecified_debt": 0.009768028898371221
+  },
+  "industry_mix": {
+   "Internet Software and Services": 0.11767758485458583,
+   "Healthcare Providers and Services": 0.08422039264686845,
+   "Asset Based Lending and Fund Finance": 0.06801338775045333,
+   "Insurance": 0.06413300608898305,
+   "Healthcare Technology": 0.05767704849699027,
+   "Food and Beverage": 0.04794003919383467,
+   "Buildings and Real Estate": 0.04368473695136329,
+   "Healthcare Equipment and Services": 0.04341331352121079,
+   "Financial Services": 0.038833150739991384,
+   "Manufacturing": 0.03797881917233401,
+   "Chemicals": 0.03681035421783998,
+   "Infrastructure and Environmental Services": 0.03402255284363885,
+   "Container and Packaging": 0.02988816281962526,
+   "Business Services": 0.029294991049118767,
+   "Leisure and Entertainment": 0.02820585404517919,
+   "Joint Ventures": 0.02738456475408832,
+   "Advertising and Media": 0.026128627159625648,
+   "Automotive": 0.024652120781108823,
+   "Professional Services": 0.02436685800065091,
+   "Consumer": 0.023923932573890708,
+   "Pharmaceuticals": 0.01863869131395361,
+   "Household Products": 0.017965926724944237,
+   "Retail": 0.017137618433220002,
+   "Distribution": 0.016271765109805974,
+   "Human Resource Support Services": 0.01579573118949216,
+   "Aerospace": 0.013093879464556198,
+   "Equity Investments": 0.0064805240942095565,
+   "Transportation": 0.004404621548398161,
+   "Education": 0.0012619633402894278,
+   "Telecommunication": 0.0006997811197491171
+  },
+  "industry_basis": "tagged industry totals",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 425.00000000000006,
+   "p50": 500.0,
+   "p90": 650.0,
+   "n": 253
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.2775493765663119,
+   "industry_hhi": 0.05202744627004766
+  }
+ },
+ {
+  "ticker": "GBDC",
+  "family": "bdc",
+  "period": "2025-09-30",
+  "source": "10-K filed 2026-11-17 (0001476765-26-000085)",
+  "n_positions": 1764,
+  "n_debt_positions": 24,
+  "total_fv_usd": 8944587000.0,
+  "size_usd": {
+   "p10": 1368100.0000000002,
+   "p50": 4833000.0,
+   "p90": 15152399.999999998,
+   "n": 24,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "other": 0.9785036469542976,
+   "first_lien": 0.015312836691062428,
+   "equity": 0.005508024014971289,
+   "subordinated": 0.0006520144529870412,
+   "second_lien": 2.3477886681632142e-05
+  },
+  "industry_mix": {
+   "Software": 0.23534789400309733,
+   "Healthcare Providers and Services": 0.06362926868886948,
+   "Diversified Consumer Services": 0.045585216860591644,
+   "Specialty Retail": 0.04304803388772012,
+   "Insurance Sectors": 0.04199180247723524,
+   "Insurance": 0.04199180247723524,
+   "Automobiles": 0.04114029229104833,
+   "Healthcare Technology": 0.040054786829712946,
+   "Healthcare Equipment and Supplies": 0.03275717007257599,
+   "Pharmaceuticals": 0.03173839367664731,
+   "ITServices": 0.028848147908669693,
+   "Hotels Restaurants Leisure": 0.026813650657473497,
+   "Hotels Restaurants and Leisure": 0.026813650657473497,
+   "Food Products": 0.022811779483798932,
+   "Professional Services": 0.021863674786388138,
+   "Commercial Services Supplies": 0.02164446438540658,
+   "Commercial Services and Supplies": 0.02164446438540658,
+   "Diversified Financial Services": 0.017324127022176523,
+   "Chemicals": 0.013535355168161187,
+   "Life Sciences Tools and Services": 0.01265772503761272,
+   "Life Sciences Tools Services": 0.012298649727012083,
+   "Real Estate Management Development": 0.011064408431557466,
+   "Real Estate": 0.011064408431557466,
+   "Container and Packaging": 0.010994820957145155,
+   "Industrial Conglomerates": 0.008968011840515759,
+   "Internet and Direct Marketing Retail": 0.008581140966481311,
+   "Internet and Direst Marketing Retail": 0.008581140966481311,
+   "Beverages": 0.00703809293259359,
+   "Water Utilities": 0.006995709626648415,
+   "Building Products": 0.00617416345210647,
+   "Aerospace and Defense": 0.005374597457159349,
+   "Air Freight and Logistics": 0.005323146095058461,
+   "Trading Companies and Distributors": 0.0051497688039943606,
+   "Road and Rail": 0.004200087053339095,
+   "Road Rail": 0.004165391881960719,
+   "Textiles Apparel Luxury Goods": 0.004133259422104609,
+   "Textiles Apparel and Luxury Goods": 0.004133259422104609,
+   "Electronic Equipment Instruments Components": 0.0033729226266137197,
+   "Electronic Equipment Instruments and Components": 0.0033729226266137197,
+   "Marine": 0.0033626717805246543,
+   "Multiline Retail": 0.00327662381287317,
+   "Auto Components": 0.0032438013922226044,
+   "Machinery": 0.0030452898150747365,
+   "Food and Staples Retailing": 0.0029738295899346154,
+   "Electrical Equipment": 0.0025220038353934906,
+   "Personal Products": 0.0023428111604904007,
+   "Paper and Forest Products": 0.001825833393787041,
+   "Media": 0.001738109807063306,
+   "Communications Equipment": 0.0016347142537226343,
+   "Leisure Products": 0.001594203698505269,
+   "Capital Markets": 0.0013912566591073247,
+   "Banks": 0.001276526035572013,
+   "Construction Engineering": 0.0012545458559771894,
+   "Construction and Engineering": 0.0012545458559771894,
+   "Household Products": 0.0009426835768829228,
+   "Oil Gas Consumable Fuels": 0.0009017787583544396,
+   "Airlines": 0.000895470545376553,
+   "Transportation Infrastructure": 0.0008728989708150527,
+   "Electric Utilities": 0.0007338225878182099,
+   "Heathcare Equipment and Supplies": 0.00031767766293325597,
+   "Energy Equipment and Services": 0.0002059040142313285,
+   "Diversified Telecommunication Services": 0.0001507071506748211,
+   "Biotechnology": 1.4686308339142147e-05
+  },
+  "industry_basis": "tagged industry totals",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 100.0,
+   "p50": 537.5,
+   "p90": 882.4999999999999,
+   "n": 24
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.12310383922700958,
+   "industry_hhi": 0.0782631387555545
+  }
+ },
+ {
+  "ticker": "GBDC",
+  "family": "bdc",
+  "period": "2026-09-30",
+  "source": "10-K filed 2026-11-17 (0001476765-26-000085)",
+  "n_positions": 1810,
+  "n_debt_positions": 33,
+  "total_fv_usd": 7951178000.0,
+  "size_usd": {
+   "p10": 504200.00000000006,
+   "p50": 3184000.0,
+   "p90": 12006200.000000002,
+   "n": 33,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "other": 0.9798226124481177,
+   "first_lien": 0.01599171845983073,
+   "equity": 0.003338373257396577,
+   "subordinated": 0.0008472958346549404
+  },
+  "industry_mix": {
+   "Software": 0.23165909678177893,
+   "Healthcare Providers and Services": 0.06174830341133978,
+   "Insurance Sectors": 0.04981964765706469,
+   "Insurance": 0.04981964765706469,
+   "Diversified Consumer Services": 0.04790107338379338,
+   "Automobiles": 0.04197754523395573,
+   "Specialty Retail": 0.04105779654272763,
+   "ITServices": 0.0315470730144023,
+   "Hotels Restaurants Leisure": 0.030544518425025237,
+   "Hotels Restaurants and Leisure": 0.030544518425025237,
+   "Healthcare Technology": 0.02994316115409706,
+   "Pharmaceuticals": 0.028738253078514908,
+   "Food Products": 0.02497403952835515,
+   "Professional Services": 0.02331803124206215,
+   "Diversified Financial Services": 0.020868292777088276,
+   "Healthcare Equipment and Supplies": 0.020216045523721533,
+   "Commercial Services Supplies": 0.019667881445644016,
+   "Commercial Services and Supplies": 0.019667881445644016,
+   "Chemicals": 0.01566501142611718,
+   "Container and Packaging": 0.013622392820651856,
+   "Real Estate Management Development": 0.012138138225089025,
+   "Real Estate": 0.012138138225089025,
+   "Internet and Direct Marketing Retail": 0.010326827751009354,
+   "Internet and Direst Marketing Retail": 0.010326827751009354,
+   "Water Utilities": 0.008176725992979814,
+   "Beverages": 0.007789786643748626,
+   "Life Sciences Tools and Services": 0.007630645771941808,
+   "Life Sciences Tools Services": 0.007464924298957589,
+   "Building Products": 0.0070219401630322005,
+   "Aerospace and Defense": 0.006432537650909636,
+   "Trading Companies and Distributors": 0.006149571800281387,
+   "Air Freight and Logistics": 0.005977269726119766,
+   "Textiles Apparel Luxury Goods": 0.004621446530202546,
+   "Textiles Apparel and Luxury Goods": 0.004621446530202546,
+   "Road Rail": 0.004499924761793205,
+   "Road and Rail": 0.004499924761793205,
+   "Industrial Conglomerates": 0.003925657632378663,
+   "Food and Staples Retailing": 0.003920502828123033,
+   "Multiline Retail": 0.0036749367275196792,
+   "Auto Components": 0.003635562797141562,
+   "Marine": 0.003634356353592372,
+   "Electronic Equipment Instruments Components": 0.0036138468132561386,
+   "Electronic Equipment Instruments and Components": 0.0036138468132561386,
+   "Personal Products": 0.0024830801776060387,
+   "Media": 0.002112921361377223,
+   "Paper and Forest Products": 0.0020246316289137577,
+   "Machinery": 0.0018999292366020056,
+   "Communications Equipment": 0.0017894848135079561,
+   "Construction Engineering": 0.0016682920751574847,
+   "Construction and Engineering": 0.0016682920751574847,
+   "Capital Markets": 0.0016119182584044148,
+   "Banks": 0.001460345077951608,
+   "Household Products": 0.0010315092345576323,
+   "Transportation Infrastructure": 0.0009769999214714925,
+   "Electric Utilities": 0.0008528459125911906,
+   "Leisure Products": 0.0005386222063702851,
+   "Energy Equipment and Services": 0.0002632240470960465,
+   "Oil Gas Consumable Fuels": 0.00015694733808101772,
+   "Heathcare Equipment and Supplies": 0.00015650863133585764,
+   "Containers Packaging": 8.686393554169535e-05,
+   "Household Durables": 6.67931019506218e-05,
+   "Biotechnology": 1.579344282576279e-05
+  },
+  "industry_basis": "tagged industry totals",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 100.0,
+   "p50": 525.0,
+   "p90": 725.0,
+   "n": 29
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.13322277529191273,
+   "industry_hhi": 0.07711373675127088
+  }
+ },
+ {
+  "ticker": "FSK",
+  "family": "bdc",
+  "period": "2025-12-31",
+  "source": "10-Q filed 2026-11-05 (0001628280-26-070499)",
+  "n_positions": 796,
+  "n_debt_positions": 482,
+  "total_fv_usd": 20421700000.0,
+  "size_usd": {
+   "p10": 1010000.0000000001,
+   "p50": 8200000.0,
+   "p90": 67200000.0,
+   "n": 482,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "unspecified_debt": 0.5658098982944613,
+   "equity": 0.2129646405539206,
+   "other": 0.17615575588712007,
+   "first_lien": 0.0367452268910032,
+   "subordinated": 0.008324478373494862
+  },
+  "industry_mix": {
+   "Software and Services": 0.21103804680900404,
+   "Commercial and Professional Services": 0.15831580342205953,
+   "Health Care Equipment and Services": 0.1512348235138224,
+   "Capital Goods": 0.14022824772663275,
+   "Financial Services": 0.06806850744538122,
+   "Insurance": 0.05244066056018419,
+   "Media and Entertainment": 0.043164990972785845,
+   "Consumer Services": 0.027181024630215492,
+   "Consumer Durables and Apparel": 0.026278303215013333,
+   "Materials": 0.02570685571364683,
+   "Transportation": 0.025549500604574893,
+   "Pharmaceuticals Biotechnology and Life Sciences": 0.018957149719245357,
+   "Equity Real Estate Investment Trusts (REITs)": 0.010882348069501268,
+   "Household and Personal Products": 0.009358488065857254,
+   "Telecommunication Services": 0.009143160021864079,
+   "Consumer Staples Distribution and Retail": 0.008174183823894787,
+   "Food Beverage and Tobacco": 0.005101618273069087,
+   "Consumer Discretionary Distribution and Retail": 0.0049856724032266075,
+   "Technology Hardware and Equipment": 0.00222781707054478,
+   "Energy": 0.0019545160916303646,
+   "Real Estate Management and Development": 8.281847845891375e-06
+  },
+  "industry_basis": "position labels",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 450.0,
+   "p50": 500.0,
+   "p90": 650.0,
+   "n": 476
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.39470759045525106,
+   "industry_hhi": 0.12490188367020788
+  }
+ },
+ {
+  "ticker": "FSK",
+  "family": "bdc",
+  "period": "2026-09-30",
+  "source": "10-Q filed 2026-11-05 (0001628280-26-070499)",
+  "n_positions": 753,
+  "n_debt_positions": 488,
+  "total_fv_usd": 16888700000.0,
+  "size_usd": {
+   "p10": 800000.0,
+   "p50": 6200000.0,
+   "p90": 60560000.0,
+   "n": 488,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "unspecified_debt": 0.5868420896812662,
+   "equity": 0.20044171546655457,
+   "other": 0.17810725514693257,
+   "first_lien": 0.03034573412992119,
+   "subordinated": 0.004263205575325514
+  },
+  "industry_mix": {
+   "Software and Services": 0.22300269152497867,
+   "Health Care Equipment and Services": 0.15191642205362418,
+   "Commercial and Professional Services": 0.13861822546914124,
+   "Capital Goods": 0.1379992685054065,
+   "Financial Services": 0.07048606877924807,
+   "Insurance": 0.05245191360861288,
+   "Media and Entertainment": 0.0445930357963444,
+   "Transportation": 0.03982894280274967,
+   "Consumer Durables and Apparel": 0.02920351492530315,
+   "Materials": 0.02892217085087826,
+   "Consumer Services": 0.02711219063874483,
+   "Pharmaceuticals Biotechnology and Life Sciences": 0.019844135382768614,
+   "Equity Real Estate Investment Trusts (REITs)": 0.018690624677626583,
+   "Telecommunication Services": 0.006039519464320882,
+   "Consumer Staples Distribution and Retail": 0.003910682634505913,
+   "Food Beverage and Tobacco": 0.0023351558177265525,
+   "Technology Hardware and Equipment": 0.002297643274469901,
+   "Consumer Discretionary Distribution and Retail": 0.001819358347947595,
+   "Household and Personal Products": 0.0008627884949029831,
+   "Energy": 5.626881488497716e-05,
+   "Real Estate Management and Development": 9.378135814162861e-06
+  },
+  "industry_basis": "position labels",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 450.0,
+   "p50": 500.0,
+   "p90": 650.0,
+   "n": 481
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.3967208843783121,
+   "industry_hhi": 0.1255960792828103
+  }
+ },
+ {
+  "ticker": "TSLX",
+  "family": "bdc",
+  "period": "2025-12-31",
+  "source": "10-Q filed 2026-11-03 (0001193125-26-445299)",
+  "n_positions": 217,
+  "n_debt_positions": 137,
+  "total_fv_usd": 3405689000.0,
+  "size_usd": {
+   "p10": 906000.0,
+   "p50": 13747500.0,
+   "p90": 57300000.0,
+   "n": 136,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.9034480247609221,
+   "equity": 0.07941241845629475,
+   "other": 0.01713955678278316
+  },
+  "industry_mix": {
+   "Internet Services": 0.19098518713980797,
+   "Business Services": 0.1400946511631538,
+   "Retail and Consumer Products": 0.12081716649205176,
+   "Human Resource Support Services": 0.09423427333919374,
+   "Healthcare": 0.09371776715688954,
+   "Transportation": 0.08377080740783534,
+   "Hotel Gaming and Leisure": 0.08352660678234448,
+   "Financial Services": 0.03628065584418626,
+   "Education": 0.033234393565844386,
+   "Oil Gas and Consumable Fuels": 0.02890779552725632,
+   "Pharmaceuticals": 0.02862424799791399,
+   "Other": 0.024400701374175004,
+   "Communications": 0.015988895429357476,
+   "Chemicals": 0.013128750251773343,
+   "Manufacturing": 0.012288100528216571
+  },
+  "industry_basis": "tagged industry totals",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 500.0,
+   "p50": 625.0,
+   "p90": 775.0,
+   "n": 125
+  },
+  "tenor_years": {
+   "p50": 5.0,
+   "n": 135
+  },
+  "concentration": {
+   "top10_issuer_share": 0.20383569961907855,
+   "industry_hhi": 0.10760622069972632
+  }
+ },
+ {
+  "ticker": "TSLX",
+  "family": "bdc",
+  "period": "2026-09-30",
+  "source": "10-Q filed 2026-11-03 (0001193125-26-445299)",
+  "n_positions": 210,
+  "n_debt_positions": 131,
+  "total_fv_usd": 3499121000.0,
+  "size_usd": {
+   "p10": 904400.0,
+   "p50": 18723000.0,
+   "p90": 58666200.0,
+   "n": 129,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.8685747077623209,
+   "equity": 0.07824736555266308,
+   "other": 0.05317792668501604
+  },
+  "industry_mix": {
+   "Internet Services": 0.12578495939596968,
+   "Business Services": 0.09418247440857093,
+   "Retail and Consumer Products": 0.07802424833279747,
+   "Healthcare": 0.07584978064489364,
+   "Hotel Gaming and Leisure": 0.06071956772005518,
+   "Human Resource Support Services": 0.05471245293977328,
+   "Transportation": 0.05386427986185295,
+   "Financial Services": 0.05176116740476462,
+   "High Tech Industries": 0.030274530953442787,
+   "Wholesale": 0.03019259689480289,
+   "Consumer": 0.02873583007498522,
+   "Construction and Building": 0.02640019083375683,
+   "Capital Equipment": 0.024480444725624616,
+   "Oil Gas and Consumable Fuels": 0.022869351476368767,
+   "Leisure Products and Services": 0.021135875709144464,
+   "Education": 0.020923676868666963,
+   "Other": 0.020505709455605224,
+   "Pharmaceuticals": 0.01944575239320051,
+   "Aerospace and Defense": 0.017124218255737976,
+   "Auto Aftermarket and Services": 0.013692114624710898,
+   "Food and Beverage": 0.013262946099835094,
+   "Container Packaging and Glass": 0.011899729306464494,
+   "Consumer Goods Non-Durable": 0.010325973096588847,
+   "Retail": 0.008526950082452628,
+   "Consumer Goods Durable": 0.00829649757827814,
+   "Chemicals": 0.008057955382237941,
+   "Transportation Consumer": 0.00792997230836246,
+   "Environmental Industries": 0.007511175183314492,
+   "Chemicals Plastics and Rubber": 0.00737199099762495,
+   "Media Diversified and Production": 0.0070413507711135775,
+   "Energy Oil and Gas": 0.007005673155705825,
+   "Energy": 0.006191725697217354,
+   "Manufacturing": 0.004727076613530528,
+   "Media Broadcasting and Subscription": 0.004597226687686037,
+   "Telecommunications": 0.004060195604600753,
+   "Media Advertising Printing and Publishing": 0.0035090594177496137,
+   "Sovereign and Public Finance": 0.002721870170816955,
+   "Utilities Electric": 0.0023213267094659767,
+   "Forest Products and Paper": 0.0017880293303187131,
+   "Utilities Oil and Gas": 0.0010205457430589406,
+   "Metals and Mining": 0.0008280525622543274,
+   "Communications": 0.00032545452659745486
+  },
+  "industry_basis": "tagged industry totals",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 500.0,
+   "p50": 612.5,
+   "p90": 775.0,
+   "n": 122
+  },
+  "tenor_years": {
+   "p50": 4.0,
+   "n": 129
+  },
+  "concentration": {
+   "top10_issuer_share": 0.2025305783938309,
+   "industry_hhi": 0.0564624400021138
+  }
+ },
+ {
+  "ticker": "MAIN",
+  "family": "bdc",
+  "period": "2025-12-31",
+  "source": "10-Q filed 2026-11-06 (0001396440-26-000159)",
+  "n_positions": 766,
+  "n_debt_positions": 303,
+  "total_fv_usd": 6824447000.0,
+  "size_usd": {
+   "p10": 895000.0,
+   "p50": 6277000.0,
+   "p90": 33660000.0,
+   "n": 301,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.6740490474905879,
+   "equity": 0.3255113564512993,
+   "subordinated": 0.0004395960581128405
+  },
+  "industry_mix": {},
+  "industry_basis": "not tagged",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 525.0,
+   "p50": 650.0,
+   "p90": 825.0,
+   "n": 189
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.27001762926725054,
+   "industry_hhi": null
+  }
+ },
+ {
+  "ticker": "MAIN",
+  "family": "bdc",
+  "period": "2026-09-30",
+  "source": "10-Q filed 2026-11-06 (0001396440-26-000159)",
+  "n_positions": 773,
+  "n_debt_positions": 315,
+  "total_fv_usd": 7009963000.0,
+  "size_usd": {
+   "p10": 768800.0000000001,
+   "p50": 6000000.0,
+   "p90": 33560000.0,
+   "n": 313,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.6727115392763129,
+   "equity": 0.3268604984077662,
+   "subordinated": 0.0004279623159209257
+  },
+  "industry_mix": {},
+  "industry_basis": "not tagged",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 525.0,
+   "p50": 650.0,
+   "p90": 850.0000000000001,
+   "n": 199
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.26126115073645895,
+   "industry_hhi": null
+  }
+ },
+ {
+  "ticker": "GSBD",
+  "family": "bdc",
+  "period": "2025-12-31",
+  "source": "10-Q filed 2026-11-05 (0001193125-26-450076)",
+  "n_positions": 578,
+  "n_debt_positions": 537,
+  "total_fv_usd": 3386802000.0,
+  "size_usd": {
+   "p10": 440800.0,
+   "p50": 3476000.0,
+   "p90": 21109000.0,
+   "n": 523,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.9364979115992018,
+   "other": 0.026586732852998198,
+   "equity": 0.022768086235924037,
+   "second_lien": 0.014147269311875923
+  },
+  "industry_mix": {},
+  "industry_basis": "not tagged",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 450.0,
+   "p50": 500.0,
+   "p90": 650.0,
+   "n": 504
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.15411205024681102,
+   "industry_hhi": null
+  }
+ },
+ {
+  "ticker": "GSBD",
+  "family": "bdc",
+  "period": "2026-09-30",
+  "source": "10-Q filed 2026-11-05 (0001193125-26-450076)",
+  "n_positions": 558,
+  "n_debt_positions": 519,
+  "total_fv_usd": 3006578000.0,
+  "size_usd": {
+   "p10": 391800.0,
+   "p50": 2866000.0,
+   "p90": 19937600.0,
+   "n": 499,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.9238526324612234,
+   "equity": 0.03587500473960762,
+   "other": 0.023232392440841382,
+   "second_lien": 0.01703997035832764
+  },
+  "industry_mix": {},
+  "industry_basis": "not tagged",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 450.0,
+   "p50": 500.0,
+   "p90": 625.0,
+   "n": 490
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.18197332648612477,
+   "industry_hhi": null
+  }
+ },
+ {
+  "ticker": "CGBD",
+  "family": "bdc",
+  "period": "2025-12-31",
+  "source": "10-Q filed 2026-11-05 (0001544206-26-000068)",
+  "n_positions": 308,
+  "n_debt_positions": 233,
+  "total_fv_usd": 3955368000.0,
+  "size_usd": {
+   "p10": 1584000.0,
+   "p50": 12138000.0,
+   "p90": 27754000.00000001,
+   "n": 229,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.7632212729637293,
+   "subordinated": 0.12409515372526653,
+   "equity": 0.05337177223459359,
+   "other": 0.03526094158621903,
+   "second_lien": 0.02405085949019156
+  },
+  "industry_mix": {
+   "Healthcare": 0.193716882256682,
+   "Software": 0.12013461388607496,
+   "Consumer Services": 0.08050817878386451,
+   "Diversified Financial Services": 0.07816436790565989,
+   "Business Services": 0.07592080313774384,
+   "Investment Funds": 0.06640351048079171,
+   "Technology": 0.06456255357282008,
+   "Leisure Products Services": 0.04938439959479467,
+   "Construction": 0.043784010623652565,
+   "Capital Equipment": 0.0428610970414816,
+   "Telecommunications": 0.024130496896023274,
+   "Environmental Industries": 0.022709193745292084,
+   "Container and Packaging": 0.022532241097171356,
+   "Automotive": 0.022170624561676927,
+   "Aerospace": 0.016812124990259487,
+   "Chemicals Plastics and Rubber": 0.013223557754746876,
+   "Transportation Consumer": 0.00930340723135666,
+   "Wholesale": 0.008307439803631264,
+   "Retail": 0.00823844450505208,
+   "Transportation": 0.007031432634613886,
+   "Utilities Oil and Gas": 0.0060180134548949325,
+   "Media Diversified and Production": 0.005479038416582249,
+   "Food and Beverage": 0.005009058676848749,
+   "Energy Sector Electricity": 0.004890143250474039,
+   "Utilities Water": 0.0036064248422036935,
+   "Sovereign and Public Finance": 0.0024943829709862596,
+   "Consumer Goods Non Durable": 0.0018433920361567832,
+   "Energy Sector Oil and Gas": 0.0005012305514428946,
+   "Consumer Goods Durable": 0.00016112431491727058,
+   "Media Advertising Printing and Publishing": 9.781098210343125e-05
+  },
+  "industry_basis": "tagged industry totals",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 425.00000000000006,
+   "p50": 500.0,
+   "p90": 670.0000000000002,
+   "n": 233
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 1.0,
+   "industry_hhi": 0.08805021165558405
+  }
+ },
+ {
+  "ticker": "CGBD",
+  "family": "bdc",
+  "period": "2026-09-30",
+  "source": "10-Q filed 2026-11-05 (0001544206-26-000068)",
+  "n_positions": 366,
+  "n_debt_positions": 290,
+  "total_fv_usd": 3777316000.0,
+  "size_usd": {
+   "p10": 1170600.0,
+   "p50": 9517500.0,
+   "p90": 24987500.0,
+   "n": 282,
+   "basis": "position principal (lender hold)"
+  },
+  "seniority_mix": {
+   "first_lien": 0.8169406530986553,
+   "subordinated": 0.06582133980847776,
+   "equity": 0.03507490503839234,
+   "other": 0.03391985208544903,
+   "unspecified_debt": 0.027036393036748846,
+   "second_lien": 0.02120685693227678
+  },
+  "industry_mix": {
+   "Healthcare": 0.11732061018305294,
+   "Software": 0.09840865368666221,
+   "Business Services": 0.08423798886461584,
+   "Diversified Financial Services": 0.08306736444290726,
+   "Investment Funds": 0.0743757080323426,
+   "Consumer Services": 0.061577669320936015,
+   "Technology": 0.048694888437587555,
+   "Wholesale": 0.047809365586598124,
+   "Construction": 0.04180416740980296,
+   "Capital Equipment": 0.03876428833491157,
+   "Leisure Products Services": 0.03758446708834109,
+   "Aerospace": 0.027115852731243485,
+   "Automotive": 0.021681186153917405,
+   "Food and Beverage": 0.021001606488228557,
+   "Container and Packaging": 0.018842980309926427,
+   "Environmental Industries": 0.01802511981327818,
+   "Consumer Goods Non Durable": 0.016350969230380135,
+   "Transportation": 0.013723304984120697,
+   "Retail": 0.013502252729404121,
+   "Telecommunications": 0.0133886062507534,
+   "Consumer Goods Durable": 0.013137335857204842,
+   "Transportation Consumer": 0.012556950516812288,
+   "Chemicals Plastics and Rubber": 0.011673398414007552,
+   "Media Diversified and Production": 0.01114983631294036,
+   "Energy Sector Oil and Gas": 0.01109334153164578,
+   "Energy Sector Electricity": 0.009804472218855527,
+   "Media Broadcasting and Subscription": 0.00727961533623099,
+   "Media Advertising Printing and Publishing": 0.005556524506746364,
+   "Utilities Oil and Gas": 0.004875302550903605,
+   "Sovereign and Public Finance": 0.004310026279927043,
+   "Utilities Electric": 0.003675773822486171,
+   "Utilities Water": 0.003467859889000893,
+   "Forest Products and Paper": 0.002831308225344544,
+   "Metals and Mining": 0.0013112044588834595
+  },
+  "industry_basis": "tagged industry totals",
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": 400.0,
+   "p50": 500.0,
+   "p90": 654.9999999999998,
+   "n": 289
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 1.0,
+   "industry_hhi": 0.06020309973438718
+  }
+ },
+ {
+  "ticker": "BXMT",
+  "family": "mreit",
+  "period": "2025-12-31",
+  "source": "10-Q filed 2026-10-29 (0001061630-26-000097)",
+  "n_positions": null,
+  "n_debt_positions": null,
+  "total_fv_usd": 18069134000.0,
+  "size_usd": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "mean": null,
+   "n": 0,
+   "basis": "mean = total loans / loan count (no loan-level table tagged)"
+  },
+  "seniority_mix": {},
+  "property_mix": {
+   "industrial": 0.28324556118738176,
+   "office": 0.27004182934278975,
+   "multifamily": 0.246706178613762,
+   "hotel": 0.10740376378856895,
+   "other": 0.0395458354561984,
+   "retail": 0.03733504881860968,
+   "life_science": 0.015721782792689456
+  },
+  "geo_mix": {
+   "US": 0.2669992098127116,
+   "Non Us": 0.23300079018728845,
+   "Sunbelt": 0.1304721908642661,
+   "GB": 0.09949076696204699,
+   "West": 0.054320035481501217,
+   "Northeast": 0.05240641305775916,
+   "IE": 0.03159448593385826,
+   "AU": 0.03057050216131,
+   "Other Europe": 0.024228582288448357,
+   "ES": 0.01893032062300274,
+   "Midwest": 0.017148746586305684,
+   "SE": 0.013894523113282573,
+   "Northwest": 0.012651823822879393,
+   "CA": 0.012601793755029986,
+   "Other International": 0.0016898153503095389
+  },
+  "spread_bps": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "n": 0
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": null,
+   "industry_hhi": 0.22875509799570856
+  }
+ },
+ {
+  "ticker": "BXMT",
+  "family": "mreit",
+  "period": "2026-09-30",
+  "source": "10-Q filed 2026-10-29 (0001061630-26-000097)",
+  "n_positions": null,
+  "n_debt_positions": null,
+  "total_fv_usd": 14563834000.0,
+  "size_usd": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "mean": null,
+   "n": 0,
+   "basis": "mean = total loans / loan count (no loan-level table tagged)"
+  },
+  "seniority_mix": {},
+  "property_mix": {
+   "industrial": 0.27758466623555306,
+   "office": 0.2570886896953096,
+   "multifamily": 0.25596508446882876,
+   "hotel": 0.1134520621424276,
+   "retail": 0.048046620141372114,
+   "other": 0.02829625770247038,
+   "life_science": 0.019566619614038445
+  },
+  "geo_mix": {
+   "US": 0.2951736472689815,
+   "Non Us": 0.20482635273101849,
+   "Sunbelt": 0.145599675195419,
+   "GB": 0.07515153633308372,
+   "Northeast": 0.07365371645955317,
+   "AU": 0.04189085786064301,
+   "West": 0.0374081783684159,
+   "Other Europe": 0.032091927166980894,
+   "ES": 0.021830240580880008,
+   "Midwest": 0.02182814635212129,
+   "Northwest": 0.016683930893472143,
+   "IE": 0.016677751202052976,
+   "CA": 0.015076764813441296,
+   "Other International": 0.0021072747739365886
+  },
+  "spread_bps": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "n": 0
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": null,
+   "industry_hhi": 0.2250293446799529
+  }
+ },
+ {
+  "ticker": "TRTX",
+  "family": "mreit",
+  "period": "2025-12-31",
+  "source": "10-Q filed 2026-10-26 (0001630472-26-000030)",
+  "n_positions": 50,
+  "n_debt_positions": 50,
+  "total_fv_usd": 4118050000.0,
+  "size_usd": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "mean": 82361000.0,
+   "n": 50,
+   "basis": "mean = total loans / loan count (no loan-level table tagged)"
+  },
+  "seniority_mix": {},
+  "property_mix": {
+   "multifamily": 0.5388052597710081,
+   "industrial": 0.19167640023797672,
+   "office": 0.10712764536613203,
+   "life_science": 0.08097934702104151,
+   "hotel": 0.06282293804106312,
+   "mixed_use": 0.0185884095627785
+  },
+  "geo_mix": {
+   "West": 0.3614392734425274,
+   "East": 0.24923131093600126,
+   "South": 0.20008717718337563,
+   "Various": 0.1334340282415221,
+   "Midwest": 0.05580821019657362
+  },
+  "spread_bps": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "n": 0
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": null,
+   "industry_hhi": 0.34937718792492345
+  }
+ },
+ {
+  "ticker": "TRTX",
+  "family": "mreit",
+  "period": "2026-09-30",
+  "source": "10-Q filed 2026-10-26 (0001630472-26-000030)",
+  "n_positions": 59,
+  "n_debt_positions": 59,
+  "total_fv_usd": 4934450000.0,
+  "size_usd": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "mean": 83634745.76271187,
+   "n": 59,
+   "basis": "mean = total loans / loan count (no loan-level table tagged)"
+  },
+  "seniority_mix": {},
+  "property_mix": {
+   "multifamily": 0.5374242316772893,
+   "industrial": 0.23198532764543162,
+   "hotel": 0.07935940175703472,
+   "office": 0.06813667176686358,
+   "life_science": 0.06758139204977252,
+   "mixed_use": 0.015512975103608304
+  },
+  "geo_mix": {
+   "West": 0.34408029263646406,
+   "South": 0.2371982693106628,
+   "East": 0.1914636889622957,
+   "Various": 0.15729291005076554,
+   "Midwest": 0.06996483903981193
+  },
+  "spread_bps": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "n": 0
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": null,
+   "industry_hhi": 0.3583904146713329
+  }
+ },
+ {
+  "ticker": "LADR",
+  "family": "mreit",
+  "period": "2025-12-31",
+  "source": "10-Q filed 2026-10-26 (0001577670-26-000055)",
+  "n_positions": null,
+  "n_debt_positions": null,
+  "total_fv_usd": 2217375000.0,
+  "size_usd": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "mean": null,
+   "n": 0,
+   "basis": "mean = total loans / loan count (no loan-level table tagged)"
+  },
+  "seniority_mix": {},
+  "property_mix": {
+   "multifamily": 0.5568746829020802,
+   "office": 0.26671627487457017,
+   "industrial": 0.06734675009865268,
+   "mixed_use": 0.050670274536332376,
+   "other": 0.02741755454084221,
+   "retail": 0.022290320762162467,
+   "hotel": 0.008684142285359941
+  },
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "n": 0
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": null,
+   "industry_hhi": 0.3896740402346099
+  }
+ },
+ {
+  "ticker": "LADR",
+  "family": "mreit",
+  "period": "2026-09-30",
+  "source": "10-Q filed 2026-10-26 (0001577670-26-000055)",
+  "n_positions": null,
+  "n_debt_positions": null,
+  "total_fv_usd": 2951526000.0,
+  "size_usd": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "mean": null,
+   "n": 0,
+   "basis": "mean = total loans / loan count (no loan-level table tagged)"
+  },
+  "seniority_mix": {},
+  "property_mix": {
+   "multifamily": 0.602604551001753,
+   "office": 0.2166516574815875,
+   "industrial": 0.080869692491274,
+   "mixed_use": 0.03996508924535986,
+   "retail": 0.021166000231744527,
+   "other": 0.020648640737028913,
+   "hotel": 0.018094368811252214
+  },
+  "geo_mix": {},
+  "spread_bps": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "n": 0
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": null,
+   "industry_hhi": 0.419409073212341
+  }
+ },
+ {
+  "ticker": "ACRE",
+  "family": "mreit",
+  "period": "2026-09-30",
+  "source": "10-Q filed 2026-11-09 (0001628280-26-072306)",
+  "n_positions": 38,
+  "n_debt_positions": 38,
+  "total_fv_usd": 1847200000.0,
+  "size_usd": {
+   "p10": 9010000.0,
+   "p50": 46950000.0,
+   "p90": 90110000.00000004,
+   "n": 38,
+   "basis": "loan face amount (Schedule IV / loan table)"
+  },
+  "seniority_mix": {
+   "Senior Mortgage Loans": 0.9884148982243396,
+   "Subordinated Debt & Preferred Equity Investments In Mortgage Loans": 0.01158510177566046
+  },
+  "property_mix": {
+   "multifamily": 0.25249025552187093,
+   "industrial": 0.2500541359896059,
+   "office": 0.24041792983975746,
+   "condo": 0.10854265915980944,
+   "hotel": 0.09933954092680815,
+   "retail": 0.036379385015158076,
+   "mixed_use": 0.012776093546990039
+  },
+  "geo_mix": {
+   "NY": 0.30543525335643135,
+   "IL": 0.1212104807275877,
+   "CA": 0.10080121264616718,
+   "Diversified Properties": 0.09614551754006063,
+   "NC": 0.06734517106972715,
+   "GA": 0.0524577739281074,
+   "MA": 0.051375054135989605,
+   "AZ": 0.045907319185794715,
+   "TX": 0.03621697704634041,
+   "OH": 0.031019922044174968,
+   "FL": 0.027067994802944997,
+   "SC": 0.026147682979644867,
+   "NJ": 0.015049805110437419,
+   "TN": 0.012721957557384148,
+   "IN": 0.00617150281507146,
+   "PA": 0.004926375054135989
+  },
+  "spread_bps": {
+   "p10": 234.0,
+   "p50": 310.00000000000006,
+   "p90": 404.0,
+   "n": 37
+  },
+  "tenor_years": {
+   "p50": 2.0,
+   "n": 35
+  },
+  "concentration": {
+   "top10_issuer_share": 0.5587916847119966,
+   "industry_hhi": 0.20721572251687664
+  }
+ },
+ {
+  "ticker": "ACRE",
+  "family": "mreit",
+  "period": "2025-12-31",
+  "source": "10-K filed 2026-02-10 (0001628280-26-006635)",
+  "n_positions": 38,
+  "n_debt_positions": 38,
+  "total_fv_usd": 1803700000.0,
+  "size_usd": {
+   "p10": 7490000.0,
+   "p50": 46950000.0,
+   "p90": 107420000.00000015,
+   "n": 38,
+   "basis": "loan face amount (Schedule IV / loan table)"
+  },
+  "seniority_mix": {
+   "Senior Mortgage Loans": 0.9883572656206686,
+   "Subordinated Debt & Preferred Equity Investments In Mortgage Loans": 0.011642734379331374
+  },
+  "property_mix": {
+   "multifamily": 0.2973887010034928,
+   "office": 0.2862449409547042,
+   "industrial": 0.20918112768198702,
+   "hotel": 0.11420968010201253,
+   "condo": 0.09297555025780341
+  },
+  "geo_mix": {
+   "NY": 0.38154903808837387,
+   "IL": 0.1221932693906969,
+   "CA": 0.0726839274823973,
+   "NC": 0.06752785940012197,
+   "Diversified Properties": 0.061262959472196045,
+   "MA": 0.05671674890502855,
+   "GA": 0.05366746132948938,
+   "TX": 0.04806786050895382,
+   "OH": 0.031768032377889895,
+   "SC": 0.02677828907246216,
+   "FL": 0.025170482896268782,
+   "PA": 0.02040250595997117,
+   "NJ": 0.015412762654543439,
+   "AZ": 0.010478460941398237,
+   "IN": 0.006320341520208461
+  },
+  "spread_bps": {
+   "p10": 246.0,
+   "p50": 325.0,
+   "p90": 422.0,
+   "n": 37
+  },
+  "tenor_years": {
+   "p50": 2.0,
+   "n": 37
+  },
+  "concentration": {
+   "top10_issuer_share": 0.5747629871929922,
+   "industry_hhi": 0.23582125385976005
+  }
+ },
+ {
+  "ticker": "GPMT",
+  "family": "mreit",
+  "period": "2025-12-31",
+  "source": "10-K filed 2026-03-02 (0001703644-26-000012)",
+  "n_positions": 43,
+  "n_debt_positions": 43,
+  "total_fv_usd": 1689967000.0,
+  "size_usd": {
+   "p10": 14173800.0,
+   "p50": 34256000.0,
+   "p90": 75349600.00000001,
+   "n": 43,
+   "basis": "loan face amount (Schedule IV / loan table)"
+  },
+  "seniority_mix": {},
+  "property_mix": {
+   "office": 0.4305705377678972,
+   "multifamily": 0.25025104040493096,
+   "retail": 0.08471881403601372,
+   "mixed_use": 0.07758021310475294,
+   "hotel": 0.06813505825853404,
+   "industrial": 0.06799955265398673,
+   "other": 0.02074478377388434
+  },
+  "geo_mix": {
+   "Northeastern Region": 0.23392231919321502,
+   "Southeastern Region": 0.2145172065490036,
+   "Southwestern Region": 0.20527678942843264,
+   "Midwestern Region": 0.20261638245007152,
+   "Western Region": 0.14366730237927722
+  },
+  "spread_bps": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "n": 0
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.4552011962363762,
+   "industry_hhi": 0.27090920951339553
+  }
+ },
+ {
+  "ticker": "GPMT",
+  "family": "mreit",
+  "period": "2024-12-31",
+  "source": "10-K filed 2025-02-27 (0001703644-25-000037)",
+  "n_positions": 54,
+  "n_debt_positions": 54,
+  "total_fv_usd": 2106334000.0,
+  "size_usd": {
+   "p10": 14046500.0,
+   "p50": 32367000.0,
+   "p90": 78085100.0,
+   "n": 54,
+   "basis": "loan face amount (Schedule IV / loan table)"
+  },
+  "seniority_mix": {},
+  "property_mix": {
+   "office": 0.4459425713111026,
+   "multifamily": 0.24999833834520072,
+   "mixed_use": 0.14147756243786597,
+   "hotel": 0.061141300477512116,
+   "industrial": 0.054557824162739625,
+   "retail": 0.03667509521282,
+   "other": 0.010207308052758964
+  },
+  "geo_mix": {
+   "Northeastern Region": 0.24589072768136488,
+   "Southeastern Region": 0.21692143791060678,
+   "Southwestern Region": 0.2106085739488609,
+   "Midwestern Region": 0.19579136072436756,
+   "Western Region": 0.1307878997347999
+  },
+  "spread_bps": {
+   "p10": null,
+   "p50": null,
+   "p90": null,
+   "n": 0
+  },
+  "tenor_years": {
+   "p50": null,
+   "n": 0
+  },
+  "concentration": {
+   "top10_issuer_share": 0.38358114145240024,
+   "industry_hhi": 0.2895439133042867
+  }
+ }
+]

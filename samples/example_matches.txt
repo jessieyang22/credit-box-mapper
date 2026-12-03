@@ -1,0 +1,48 @@
+$ python -m cbm match --type cre_bridge --size 25e6 --property multifamily --state CA
+1. ACRE  fit 89/100  (data coverage 85%, as of 2026-09-30)
+   median loan $47M, deal $25M is inside p10-p90 ($9M to $90M); 25% of its book is multifamily; 10% in CA; 99% of loans are tagged senior or first mortgage
+2. GPMT  fit 75/100  (data coverage 75%, as of 2025-12-31)
+   median loan $34M, deal $25M is inside p10-p90 ($14M to $75M); 25% of its book is multifamily; 0% in CA, 14% in the West region
+3. TRTX  fit 72/100  (data coverage 75%, as of 2026-09-30)
+   mean loan $84M (no distribution tagged), deal $25M; 54% of its book is multifamily; 0% in CA, 34% in the West region
+4. LADR  fit 65/100  (data coverage 30%, as of 2026-09-30)
+   loan size not available in the filing data; 60% of its book is multifamily
+5. BXMT  fit 53/100  (data coverage 45%, as of 2026-09-30)
+   loan size not available in the filing data; 26% of its book is multifamily; 2% in CA, 5% in the West region
+
+$ python -m cbm match --type cre_refi --size 80e6 --property office --state NY
+1. ACRE  fit 83/100  (data coverage 85%, as of 2026-09-30)
+   median loan $47M, deal $80M is inside p10-p90 ($9M to $90M); 24% of its book is office; 31% in NY; 99% of loans are tagged senior or first mortgage
+2. GPMT  fit 68/100  (data coverage 75%, as of 2025-12-31)
+   median loan $34M, deal $80M is above p90 ($75M); 43% of its book is office; 0% in NY, 23% in the Northeast region
+3. LADR  fit 56/100  (data coverage 30%, as of 2026-09-30)
+   loan size not available in the filing data; 22% of its book is office
+4. BXMT  fit 54/100  (data coverage 45%, as of 2026-09-30)
+   loan size not available in the filing data; 26% of its book is office; 0% in NY, 7% in the Northeast region
+5. TRTX  fit 44/100  (data coverage 75%, as of 2026-09-30)
+   mean loan $84M (no distribution tagged), deal $80M; 7% of its book is office; 0% in NY
+
+$ python -m cbm match --type venture_debt --size 15e6 --industry software --spread 700
+1. HTGC  fit 95/100  (data coverage 95%, as of 2026-09-30)
+   median loan $21M, deal $15M is inside p10-p90 ($7M to $65M); 31% of its book is in software industries; 96% of its book is first lien; target spread 700 bps vs its p10-p90 145-775 bps (median 275)
+2. TPVG  fit 90/100  (data coverage 95%, as of 2026-09-30)
+   median loan $4M, deal $15M is inside p10-p90 ($815K to $20M); 40% of its book is in software industries; 80% of its book is first lien; target spread 700 bps vs its p10-p90 202-775 bps (median 350)
+3. ARCC  fit 87/100  (data coverage 95%, as of 2026-09-30)
+   median loan $8M, deal $15M is inside p10-p90 ($600K to $57M); 25% of its book is in software industries; 48% of its book is first lien; target spread 700 bps vs its p10-p90 450-650 bps (median 500)
+4. OBDC  fit 84/100  (data coverage 95%, as of 2026-09-30)
+   median loan $26M, deal $15M is inside p10-p90 ($1M to $122M); 18% of its book is in software industries; 59% of its book is first lien; target spread 700 bps vs its p10-p90 425-650 bps (median 500)
+5. TSLX  fit 82/100  (data coverage 95%, as of 2026-09-30)
+   median loan $19M, deal $15M is inside p10-p90 ($904K to $59M); 13% of its book is in software industries; 87% of its book is first lien; target spread 700 bps vs its p10-p90 500-775 bps (median 612)
+
+$ python -m cbm match --type corporate_growth --size 40e6 --industry healthcare --spread 550
+1. HTGC  fit 92/100  (data coverage 95%, as of 2026-09-30)
+   median loan $21M, deal $40M is inside p10-p90 ($7M to $65M); 47% of its book is in healthcare industries; 96% of its book is first lien; target spread 550 bps vs its p10-p90 145-775 bps (median 275)
+2. OBDC  fit 89/100  (data coverage 95%, as of 2026-09-30)
+   median loan $26M, deal $40M is inside p10-p90 ($1M to $122M); 20% of its book is in healthcare industries; 59% of its book is first lien; target spread 550 bps vs its p10-p90 425-650 bps (median 500)
+3. TSLX  fit 72/100  (data coverage 95%, as of 2026-09-30)
+   median loan $19M, deal $40M is inside p10-p90 ($904K to $59M); 10% of its book is in healthcare industries; 87% of its book is first lien; target spread 550 bps vs its p10-p90 500-775 bps (median 612)
+4. ARCC  fit 70/100  (data coverage 95%, as of 2026-09-30)
+   median loan $8M, deal $40M is inside p10-p90 ($600K to $57M); 13% of its book is in healthcare industries; 48% of its book is first lien; target spread 550 bps vs its p10-p90 450-650 bps (median 500)
+5. MAIN  fit 64/100  (data coverage 65%, as of 2026-09-30)
+   median loan $6M, deal $40M is above p90 ($34M); industry mix not tagged in the filing; 67% of its book is first lien; target spread 550 bps vs its p10-p90 525-850 bps (median 650)
+

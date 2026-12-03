@@ -1,0 +1,14 @@
+<html xmlns="http://www.w3.org/1999/xhtml" xmlns:ix="http://www.xbrl.org/2013/inlineXBRL" xmlns:xbrli="http://www.xbrl.org/2003/instance" xmlns:xbrldi="http://xbrl.org/2006/xbrldi" xmlns:us-gaap="http://fasb.org/us-gaap/2026"><body>
+<ix:header><ix:resources>
+<xbrli:context id="c1"><xbrli:entity><xbrli:identifier scheme="x">1</xbrli:identifier><xbrli:segment><xbrldi:typedMember dimension="us-gaap:InvestmentIdentifierAxis"><us-gaap:limitedToken.domain>Acme Software, LLC | First lien senior secured loan</us-gaap:limitedToken.domain></xbrldi:typedMember></xbrli:segment></xbrli:entity><xbrli:period><xbrli:instant>2026-09-30</xbrli:instant></xbrli:period></xbrli:context>
+<xbrli:context id="c2"><xbrli:entity><xbrli:identifier scheme="x">1</xbrli:identifier><xbrli:segment><xbrldi:typedMember dimension="us-gaap:InvestmentIdentifierAxis"><us-gaap:limitedToken.domain>Beta Bio Inc | Warrants</us-gaap:limitedToken.domain></xbrldi:typedMember></xbrli:segment></xbrli:entity><xbrli:period><xbrli:instant>2026-09-30</xbrli:instant></xbrli:period></xbrli:context>
+<xbrli:context id="c3"><xbrli:entity><xbrli:identifier scheme="x">1</xbrli:identifier><xbrli:segment><xbrldi:typedMember dimension="us-gaap:InvestmentIdentifierAxis"><us-gaap:limitedToken.domain>Acme Software, LLC | First lien senior secured loan</us-gaap:limitedToken.domain></xbrldi:typedMember></xbrli:segment></xbrli:entity><xbrli:period><xbrli:instant>2025-12-31</xbrli:instant></xbrli:period></xbrli:context>
+</ix:resources></ix:header>
+<ix:nonNumeric name="dei:DocumentPeriodEndDate" contextRef="c1">2026-09-30</ix:nonNumeric>
+<ix:nonFraction name="us-gaap:InvestmentOwnedAtFairValue" contextRef="c1" scale="6" unitRef="usd" decimals="-5">12.5</ix:nonFraction>
+<ix:nonFraction name="us-gaap:InvestmentOwnedBalancePrincipalAmount" contextRef="c1" scale="6" unitRef="usd" decimals="-5">13.0</ix:nonFraction>
+<ix:nonFraction name="us-gaap:InvestmentBasisSpreadVariableRate" contextRef="c1" scale="-2" unitRef="pure" decimals="4">5.25</ix:nonFraction>
+<ix:nonFraction name="us-gaap:InvestmentOwnedAtFairValue" contextRef="c2" scale="3" unitRef="usd" decimals="0">1,200</ix:nonFraction>
+<ix:nonFraction name="us-gaap:InvestmentOwnedAtFairValue" contextRef="c3" scale="6" unitRef="usd" decimals="-5">11.0</ix:nonFraction>
+<ix:nonFraction name="us-gaap:InvestmentOwnedBalancePrincipalAmount" contextRef="c3" scale="6" unitRef="usd" decimals="-5">11.5</ix:nonFraction>
+</body></html>
